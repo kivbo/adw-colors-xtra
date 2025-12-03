@@ -1,0 +1,120 @@
+@define-color window_bg_color #ffffff;
+@define-color window_fg_color #161616;
+@define-color view_bg_color #ffffff;
+@define-color view_fg_color #161616;
+@define-color accent_bg_color #0f62fe;
+@define-color accent_fg_color #ffffff;
+@define-color headerbar_bg_color #f2f2f2;
+@define-color headerbar_fg_color #262626;
+@define-color headerbar_backdrop_color @window_bg_color;
+@define-color popover_bg_color #f4f4f8;
+@define-color popover_fg_color @view_fg_color;
+@define-color dialog_bg_color #f4f4f8;
+@define-color dialog_fg_color @view_fg_color;
+@define-color card_bg_color #f4f4f8;
+@define-color card_fg_color @view_fg_color;
+@define-color sidebar_bg_color #f2f2f2;
+@define-color sidebar_fg_color #262626;
+@define-color sidebar_backdrop_color @window_bg_color;
+@define-color sidebar_shade_color rgba(0,0,0,0.25);
+@define-color sidebar_border_color rgba(0, 0, 0, 0.07);
+@define-color destructive_bg_color #ee5396;
+@define-color success_bg_color #42be65;
+@define-color warning_bg_color #ffe97b;
+@define-color error_bg_color #ee5396;
+button.titlebutton {
+  min-width: 18px;
+  min-height: 18px;
+  border-radius: 24px;
+  color: transparent;
+}
+
+.titlebar .right {
+  margin-right: 0px;
+}
+.titlebar .left {
+  margin-left: 0px;
+}
+
+button.titlebutton {
+  margin: 0 4px;
+  border-width: 0;
+}
+button.titlebutton.close {
+  background-color: #ee5396;
+}
+button.titlebutton.close:hover {
+  background-color: mix(black,#ee5396,0.7);
+}
+button.titlebutton.close:active {
+  background-color: mix(black,#ee5396,0.5);
+}
+button.titlebutton.maximize {
+  background-color: #42be65;
+}
+button.titlebutton.maximize:hover {
+  background-color: mix(black,#42be65,0.7);
+}
+button.titlebutton.maximize:active {
+  background-color: mix(black,#42be65,0.5);
+}
+button.titlebutton.minimize {
+  background-color: #ffe97b;
+}
+button.titlebutton.minimize:hover {
+  background-color: mix(black,#ffe97b,0.7);
+}
+button.titlebutton.minimize:active {
+  background-color: mix(black,#ffe97b,0.5);
+}
+
+.maximized button.titlebutton.maximize {
+  background-color: #42be65;
+}
+.maximized button.titlebutton.maximize:hover {
+  background-color: mix(black,#42be65,0.7);
+}
+.maximized button.titlebutton.maximize:active {
+  background-color: mix(black,#42be65,0.5);
+}
+
+button.titlebutton:backdrop {
+  opacity: 0.5;
+}
+button.titlebutton:backdrop.close {
+  background-color: mix(@headerbar_bg_color,@headerbar_fg_color,0.2);
+}
+button.titlebutton:backdrop.close:hover {
+  background-color: mix(black,#ee5396,0.7);
+}
+button.titlebutton:backdrop.close:active {
+  background-color: mix(black,#ee5396,0.5);
+}
+button.titlebutton:backdrop.maximize {
+  background-color: mix(@headerbar_bg_color,@headerbar_fg_color,0.2);
+}
+button.titlebutton:backdrop.maximize:hover {
+  background-color: mix(black,#42be65,0.7);
+}
+button.titlebutton:backdrop.maximize:active {
+  background-color: mix(black,#42be65,0.5);
+}
+button.titlebutton:backdrop.minimize {
+  background-color: mix(@headerbar_bg_color,@headerbar_fg_color,0.2);
+}
+button.titlebutton:backdrop.minimize:hover {
+  background-color: mix(black,#ffe97b,0.7);
+}
+button.titlebutton:backdrop.minimize:active {
+  background-color: mix(black,#ffe97b,0.5);
+}
+
+.maximized button.titlebutton:backdrop.maximize {
+  background-color: mix(@headerbar_bg_color,@headerbar_fg_color,0.2);
+}
+.maximized button.titlebutton:backdrop.maximize:hover {
+  background-color: mix(black,#42be65,0.7);
+}
+.maximized button.titlebutton:backdrop.maximize:active {
+  background-color: mix(black,#42be65,0.5);
+}

@@ -1,0 +1,27 @@
+// This file contains the main colors for the theme
+
+@use '../../abstracts/settings' as *;
+
+// oxocarbon theme
+// light / dark
+$red:          if($variant == 'light', #ee5396, #ee5396);
+$orange:       if($variant == 'light', #FF6F00, #ffa348);
+$yellow:       if($variant == 'light', #ffe97b, #ffe97b);
+$green:        if($variant == 'light', #42be65, #42be65);
+$blue:         if($variant == 'light', #0f62fe, #78a9ff);
+$cyan:         if($variant == 'light', #08bdba, #3ddbd9);
+$purple:       if($variant == 'light', #be95ff, #be95ff);
+$pink:         if($variant == 'light', #ff7eb6, #ff7eb6);
+$slate:        if($variant == 'light', #525252, #525252);
+
+$window_bg: if($variant == 'light', #ffffff, #161616);
+$window_fg: if($variant == 'light', #161616, #ffffff);
+
+$view_bg:   if($variant == 'light', #ffffff, #161616);
+$view_fg:   if($variant == 'light', #161616, #ffffff);
+
+
+$header_bg: if($variant == 'light', #f2f2f2, #1f1f1f);
+$header_fg: if($variant == 'light', #262626, #dde1e6);
+
+$menu_bg:   if($variant == 'light', #f4f4f8, #262626);
